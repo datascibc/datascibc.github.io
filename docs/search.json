@@ -4,7 +4,28 @@
     "href": "onboarding.html",
     "title": "Onboarding",
     "section": "",
-    "text": "Our on-boarding process is heavily inspired by Kirstie Whittacre’s Lab group. On-boarding aims to:\n\nComplete a minimum example of using git and github, by;\nWriting a short member profile.\nInvesting some time in the lab group.\n\nThis process also serves to create a front end directory of lab members, building our community over time.\nIn order to “on-board”, please complete the following technical steps:\n\nInstall git on your local machine.\nClone a copy of this website repo and create a new branch.\nName the branch as firstname-lastname (e.g. ed-palmer)\nAdd a profile page as a .qmd document in the people folder:\n\nUse a category of “active lab member” in the yaml header of the file.\nTake a look at any of the other profiles for examples.\n\nPush your branch to github.\nSubmit a pull request on github.\n\nThis will complete the technical aspects of on-boarding. You will have learnt through this process, all the vital steps that we will be using for sharing code and completing project peer review. If it feels daunting, please do not worry. We are all here to help you with this process.\nBeyond this, new members are expected to:\n\nRead and understand the lab charter, and follow our code of conduct.\nContribute your knowledge and experience to others in the lab (as we will do with you.)\n\nWe look forward to seeing you in the lab!"
+    "text": "Our on-boarding process is heavily inspired by Kirstie Whittacre’s Lab group. On-boarding aims to:\n\nComplete a minimum example of using git and github, by;\nWriting a short member profile.\nInvesting some time in the lab group.\n\nThis process also serves to create a front end directory of lab members, building our community over time.\nIn order to “on-board”, please complete the following technical steps:\n\nInstall git on your local machine.\nClone a copy of this website repo and create a new branch.\nName the branch as firstname-lastname (e.g. ed-palmer)\nAdd a profile page as a .qmd document in the people folder:\n\nUse a category of “active lab member” in the yaml header of the file.\nTake a look at any of the other profiles for examples.\n\nPush your branch to github.\nSubmit a pull request on github.\n\nThis will complete the technical aspects of on-boarding. You will have learnt through this process, all the vital steps that we will be using for sharing code and completing project peer review. If it feels daunting, please do not worry. We are all here to help you with this process."
+  },
+  {
+    "objectID": "onboarding.html#technical-onboarding",
+    "href": "onboarding.html#technical-onboarding",
+    "title": "Onboarding",
+    "section": "",
+    "text": "Our on-boarding process is heavily inspired by Kirstie Whittacre’s Lab group. On-boarding aims to:\n\nComplete a minimum example of using git and github, by;\nWriting a short member profile.\nInvesting some time in the lab group.\n\nThis process also serves to create a front end directory of lab members, building our community over time.\nIn order to “on-board”, please complete the following technical steps:\n\nInstall git on your local machine.\nClone a copy of this website repo and create a new branch.\nName the branch as firstname-lastname (e.g. ed-palmer)\nAdd a profile page as a .qmd document in the people folder:\n\nUse a category of “active lab member” in the yaml header of the file.\nTake a look at any of the other profiles for examples.\n\nPush your branch to github.\nSubmit a pull request on github.\n\nThis will complete the technical aspects of on-boarding. You will have learnt through this process, all the vital steps that we will be using for sharing code and completing project peer review. If it feels daunting, please do not worry. We are all here to help you with this process."
+  },
+  {
+    "objectID": "onboarding.html#non-technical-onboarding",
+    "href": "onboarding.html#non-technical-onboarding",
+    "title": "Onboarding",
+    "section": "Non-technical Onboarding",
+    "text": "Non-technical Onboarding\nWe welcome lab group members who want to collaborate, but also recognise that not everyone shares our love for the technical nature of our work. If you want to onboard, we can of course do the above on your behalf."
+  },
+  {
+    "objectID": "onboarding.html#all-onboarding",
+    "href": "onboarding.html#all-onboarding",
+    "title": "Onboarding",
+    "section": "All Onboarding",
+    "text": "All Onboarding\nAll new members are expected to:\n\nRead and understand the lab charter, and follow our code of conduct.\nContribute your knowledge and experience to others in the lab (as we will do with you.)\n\nWe look forward to seeing you in the lab!"
   },
   {
     "objectID": "people/ed-palmer.html",
